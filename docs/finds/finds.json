@@ -3536,5 +3536,48 @@
       1796692860,
       "294b1988ddb253fd139a0d5d3a8d036b646b8e0c107172cf8917a41de9c58c21"
     ]
+  },
+  {
+    "id": "8e6e629a872b43b18bc1bc9b",
+    "title": "Saved attachment",
+    "note": "",
+    "body": "",
+    "saved_at": "2026-12-08T10:37:48+00:00",
+    "tags": [
+      "joke",
+      "telugu"
+    ],
+    "tag_method": "chosen",
+    "attachments": [
+      {
+        "url": "https://xbv2illt6mwhw67z.public.blob.vercel-storage.com/media/8e6e629a872b43b18bc1bc9b.jpg",
+        "type": "image/jpeg",
+        "backup_url": "https://saved-finds-media.marathepriyaranjan.workers.dev/media/8e6e629a872b43b18bc1bc9b.jpg",
+        "sha256": "0353d12a1fdbf907bb63c357c6efdd0eab34ae9ab56faee8c3edc4b13c098ada",
+        "size": 169743
+      }
+    ],
+    "revision": [
+      1796726283,
+      "d4c7912bb7311cd60bf7ecb7fa1689862f18b15fc90bc50179a47629dc8875ed"
+    ]
+  },
+  {
+    "id": "daf1a5e6253895b4b1a6ccf5",
+    "title": "https://www.facebook.com/share/p/1R3MA4QMwP/?mibextid=wwXIfr",
+    "note": "Mohana Joglekar writes about her recent trip to Narwan, Ratnagiri, where she meets and sees the work of Ashutosh Joshi, who has been working on suistainable development. https://www.facebook.com/share/p/1R3MA4QMwP/?mibextid=wwXIfr",
+    "body": "https://www.facebook.com/share/p/1R3MA4QMwP/?mibextid=wwXIfr",
+    "saved_at": "2026-12-08T11:24:48+00:00",
+    "tags": [
+      "bmm",
+      "konkan",
+      "marathi"
+    ],
+    "tag_method": "chosen",
+    "attachments": [],
+    "revision": [
+      1796729203,
+      "31c029911d255b8eb7c4b1abeedd1f5eace74fe2a12e57abca4184f48830dde0"
+    ]
   }
 ]
