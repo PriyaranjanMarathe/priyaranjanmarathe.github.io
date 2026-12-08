@@ -3493,5 +3493,48 @@
       1796618041,
       "dacad9c2ecec560dcaf3c41330d5c7e592ea79365aa98d636c12b7dbed304972"
     ]
+  },
+  {
+    "id": "3715fb7fc091866540ddbe17",
+    "title": "Saved attachment",
+    "note": "Excellent photo taken by friend Laukik Thakre.",
+    "body": "",
+    "saved_at": "2026-12-07T19:02:07+00:00",
+    "tags": [
+      "bmmphotography",
+      "bull",
+      "maharashtra"
+    ],
+    "tag_method": "chosen",
+    "attachments": [
+      {
+        "url": "https://xbv2illt6mwhw67z.public.blob.vercel-storage.com/media/3715fb7fc091866540ddbe17.jpg",
+        "type": "image/jpeg",
+        "backup_url": "https://saved-finds-media.marathepriyaranjan.workers.dev/media/3715fb7fc091866540ddbe17.jpg",
+        "sha256": "86fa1e1c7a9f821559b2cfd41d2902d6ed7138912002dfd50e7d260bcb61cd59",
+        "size": 688557
+      }
+    ],
+    "revision": [
+      1796670177,
+      "2beb6cc0b2903be313bf843d287920864bddd7e04aa94d55d7db6e67f340b01d"
+    ]
+  },
+  {
+    "id": "a86e46225daf85a04ae1f750",
+    "title": "‘Ozempic Babies’: How GLP-1 Agonists Affect Fertility’ was a #TIL for me. It was a top article on HackerNews too. https:",
+    "note": "",
+    "body": "‘Ozempic Babies’: How GLP-1 Agonists Affect Fertility’ was a #TIL for me. It was a top article on HackerNews too. https://health.clevelandclinic.org/ozempic-babies",
+    "saved_at": "2026-12-08T01:20:44+00:00",
+    "tags": [
+      "glp1",
+      "til"
+    ],
+    "tag_method": "chosen",
+    "attachments": [],
+    "revision": [
+      1796692860,
+      "294b1988ddb253fd139a0d5d3a8d036b646b8e0c107172cf8917a41de9c58c21"
+    ]
   }
 ]
