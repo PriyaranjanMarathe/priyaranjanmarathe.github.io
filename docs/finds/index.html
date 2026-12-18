@@ -10,7 +10,34 @@
 <nav><a href="/">Home</a> · <a href="/blog/">Blog</a></nav><header class="intro"><h1>Linked Blog</h1>
 <p class="tagline">Social media is here to stay, I curate the best here.</p>
 <p class="meta">Inspired by <a href="https://simonwillison.net/2024/Dec/22/link-blog/">Simon Willison’s link blog</a>.</p></header>
-<label for="search">Search words or tags</label><input id="search" type="search" placeholder="Try science, history, or a phrase"><p><button id="clear">Show all</button><span id="count" role="status"></span></p><main><article id="c72b40f28f1b533991b72b7d" data-tags="[&quot;mohammadshah&quot;, &quot;music&quot;]">
+<label for="search">Search words or tags</label><input id="search" type="search" placeholder="Try science, history, or a phrase"><p><button id="clear">Show all</button><span id="count" role="status"></span></p><main><article id="f972101aa171fc482475ae47" data-tags="[&quot;gemini&quot;, &quot;googleresearch&quot;, &quot;groundsource&quot;]">
+<h2><a href="#f972101aa171fc482475ae47">**Note for the team**</a></h2>
+<p class="meta">Saved 2026-12-18</p>
+<div class="body">**Note for the team**
+
+Google Research recently released **Groundsource**, a dataset and methodology that turns historical news reports into structured flood event records using Gemini.
+
+**High-level summary**  
+They started with web-crawled flood-related articles (~9.5M URLs filtered down to ~7.5M accessible ones), translated them (80 languages → English via Cloud Translation), then used Gemini to extract actual flood events, dates, and locations. After geocoding (Google Maps / WebRef) and aggregation, this produced **~2.6 million** localized urban flash-flood events (2000–present, 150+ countries). The dataset is now open and was used to help train 24-hour urban flash-flood forecasts on Flood Hub.
+
+**What’s publicly available**
+
+- Dataset: Zenodo (CC BY 4.0) — <a href="https://doi.org/10.5281/zenodo.18647053" rel="noreferrer noopener">https://doi.org/10.5281/zenodo.18647053</a>
+- Paper (EarthArXiv preprint): <a href="https://doi.org/10.31223/X5RR2K" rel="noreferrer noopener">https://doi.org/10.31223/X5RR2K</a>  
+  (includes methodology, validation numbers, and the full Gemini prompt in the appendix)
+- Official blog: <a href="https://research.google/blog/introducing-groundsource-turning-news-reports-into-data-with-gemini/" rel="noreferrer noopener">https://research.google/blog/introducing-groundsource-turning-news-reports-into-data-with-gemini/</a>
+
+**What’s not public**  
+The full production pipeline (crawler, internal text extraction, Gemini serving at scale, high-volume geocoding). The authors note that the ingestion/NER stages rely on proprietary Google infrastructure, but the extraction logic and prompts are documented so the approach can be adapted with open models + independent crawling.
+
+**Why this might be interesting**  
+It’s a concrete example of using an LLM as a scalable data-generation tool to turn unstructured public text into training/validation data for a domain (here, hydrology/disaster forecasting) that previously lacked dense historical labels. Worth a look if we’re thinking about similar “news/reports → structured events” approaches for other hazards or observational datasets.
+
+Links above if anyone wants to dig in.
+
+Save  
+#Groundsource #GoogleResearch #Gemini #FloodForecasting #OpenDataset #LLMDataExtraction #NewsToStructuredData #Hydrology #DisasterRisk #EarthAI #Zenodo #EarthArXiv #DataPipeline #LLMForScience #ToReview #InterestingPaper</div>
+<p class="meta">Tags: <button class="tag" data-tag="gemini">#gemini</button> <button class="tag" data-tag="googleresearch">#googleresearch</button> <button class="tag" data-tag="groundsource">#groundsource</button></p></article><article id="c72b40f28f1b533991b72b7d" data-tags="[&quot;mohammadshah&quot;, &quot;music&quot;]">
 <h2><a href="#c72b40f28f1b533991b72b7d">मोहम्मद शाह ‘रंगीला’ — बादशाह आणि बंदिश</a></h2>
 <p class="meta">Saved 2026-12-10</p>
 <div class="body">मोहम्मद शाह ‘रंगीला’ — बादशाह आणि बंदिश

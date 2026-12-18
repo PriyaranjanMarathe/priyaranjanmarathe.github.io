@@ -3614,5 +3614,23 @@
       1796932831,
       "ded11553b21e367a56e93eb8623a2d2ed21ddf36338e26e3014960b79ef509b8"
     ]
+  },
+  {
+    "id": "f972101aa171fc482475ae47",
+    "title": "**Note for the team**",
+    "note": "",
+    "body": "**Note for the team**\n\nGoogle Research recently released **Groundsource**, a dataset and methodology that turns historical news reports into structured flood event records using Gemini.\n\n**High-level summary**  \nThey started with web-crawled flood-related articles (~9.5M URLs filtered down to ~7.5M accessible ones), translated them (80 languages → English via Cloud Translation), then used Gemini to extract actual flood events, dates, and locations. After geocoding (Google Maps / WebRef) and aggregation, this produced **~2.6 million** localized urban flash-flood events (2000–present, 150+ countries). The dataset is now open and was used to help train 24-hour urban flash-flood forecasts on Flood Hub.\n\n**What’s publicly available**\n\n- Dataset: Zenodo (CC BY 4.0) — https://doi.org/10.5281/zenodo.18647053\n- Paper (EarthArXiv preprint): https://doi.org/10.31223/X5RR2K  \n  (includes methodology, validation numbers, and the full Gemini prompt in the appendix)\n- Official blog: https://research.google/blog/introducing-groundsource-turning-news-reports-into-data-with-gemini/\n\n**What’s not public**  \nThe full production pipeline (crawler, internal text extraction, Gemini serving at scale, high-volume geocoding). The authors note that the ingestion/NER stages rely on proprietary Google infrastructure, but the extraction logic and prompts are documented so the approach can be adapted with open models + independent crawling.\n\n**Why this might be interesting**  \nIt’s a concrete example of using an LLM as a scalable data-generation tool to turn unstructured public text into training/validation data for a domain (here, hydrology/disaster forecasting) that previously lacked dense historical labels. Worth a look if we’re thinking about similar “news/reports → structured events” approaches for other hazards or observational datasets.\n\nLinks above if anyone wants to dig in.\n\nSave  \n#Groundsource #GoogleResearch #Gemini #FloodForecasting #OpenDataset #LLMDataExtraction #NewsToStructuredData #Hydrology #DisasterRisk #EarthAI #Zenodo #EarthArXiv #DataPipeline #LLMForScience #ToReview #InterestingPaper",
+    "saved_at": "2026-12-18T10:46:29+00:00",
+    "tags": [
+      "gemini",
+      "googleresearch",
+      "groundsource"
+    ],
+    "tag_method": "chosen",
+    "attachments": [],
+    "revision": [
+      1797590844,
+      "300d3a425a18859be41b1b5f2e9351ffc722fdee9dc26b76d8e53c1bef8508d8"
+    ]
   }
 ]
