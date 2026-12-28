@@ -3632,5 +3632,20 @@
       1797590844,
       "300d3a425a18859be41b1b5f2e9351ffc722fdee9dc26b76d8e53c1bef8508d8"
     ]
+  },
+  {
+    "id": "ai-and-economics-shared-reading-invitation",
+    "title": "AI and Economics: A Shared Reading Invitation",
+    "note": "",
+    "body": "I came across an interesting discussion initiated by Shubhendu Trivedi (@_onionesque) on X. He is looking for serious analytical writing on how AI will affect the human economy, grounded in economic theory and empirical evidence rather than the narratives circulating in podcasts and social media.\n\nSome of the questions I would love to explore are: How will AI affect economic growth, employment, wages, inequality and the distribution of wealth? Who will benefit from the productivity gains?\n\nInspired by his discussion, I put together a few readings:\n\n1. Daron Acemoglu — The Simple Macroeconomics of AI\nhttps://www.nber.org/papers/w32487?utm_source=chatgpt.com\n\n2. David Autor — Applying AI to Rebuild Middle Class Jobs\nhttps://www.nber.org/papers/w32140?utm_source=chatgpt.com\n\n3. Charles I. Jones and Christopher Tonetti — Past Automation and Future AI\nhttps://www.nber.org/papers/w36050?utm_source=chatgpt.com\n\n4. Alex Imas, Andrew Koh and Shane Legg — Organizing Intelligence\nhttps://arxiv.org/abs/2611.05417?utm_source=chatgpt.com\n\n5. Bank for International Settlements — AI and the Global Economy\nhttps://www.bis.org/publications/bulletin-130-ai-and-global-economy-implications-central-banks?utm_source=chatgpt.com\n\nWould anyone in Sahitya Ranga be interested in reading and discussing these papers with me, one at a time? Even one interested reader would make this worthwhile. We could begin with Acemoglu and take it from there, at a mutually comfortable pace.\n\nAcknowledgments: The inspiration for this reading exercise comes from Shubhendu Trivedi’s original discussion.\nhttps://x.com/_onionesque/status/2137341364979601450\nEmaad Manzoor recommended Autor and Acemoglu; Neal Parikh suggested Susan Athey; Anton Tsitsulin, Eric Gao and others recommended Alex Imas, with Gao also pointing to Andrew Koh. Chad Jones was suggested by @bitcoinmalayali. Shubhendu himself highlighted the work of the BIS. The specific papers above are my starting selections based on their recommendations.",
+    "saved_at": "2026-12-28T17:04:33+00:00",
+    "tags": [
+      "ai",
+      "economics",
+      "reading",
+      "sahityaranga"
+    ],
+    "tag_method": "chosen",
+    "attachments": []
   }
 ]
