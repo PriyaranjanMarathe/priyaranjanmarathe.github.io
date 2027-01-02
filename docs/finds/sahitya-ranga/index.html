@@ -28,7 +28,10 @@ main { padding-block: 1.75rem 3rem; }
 .filter { display: grid; gap: .3rem; max-width: 38rem; }
 .filter[hidden], [hidden] { display: none !important; }
 .filter label { font-weight: 650; }
-input { width: 100%; font: inherit; color: inherit; background: #fffdf8; border: 1px solid #798b7d; border-radius: .35rem; padding: .65rem .85rem; }
+.buy-filter { display: inline-flex; align-items: center; justify-self: start; gap: .45rem; font-size: .9rem; padding-block: .25rem; }
+.buy-filter input { margin: 0; accent-color: var(--link); }
+.buy-tag { display: inline-block; margin-inline-start: .35rem; padding: 0 .4rem; border-radius: .3rem; background: var(--accent); color: var(--ink); font-size: .8em; white-space: nowrap; }
+input[type="search"] { width: 100%; font: inherit; color: inherit; background: #fffdf8; border: 1px solid #798b7d; border-radius: .35rem; padding: .65rem .85rem; }
 #count { margin: .2rem 0 0; color: var(--muted); font-size: .875rem; }
 h2 { font-size: 1.65rem; font-weight: 500; margin: 2rem 0 .6rem; }
 .entries, .access { list-style: none; padding: 0; margin: 0; }
@@ -72,9 +75,46 @@ footer { border-top: 1px solid var(--rule); padding-block: 1rem 2rem; font-size:
 <div class="filter" hidden>
 <label for="search">Search the reading list</label>
 <input id="search" type="search" placeholder="Title, author, language, or ISBN">
+<label class="buy-filter"><input type="checkbox" id="books-to-buy"> Books to buy</label>
 <p id="count" role="status"></p>
 </div>
-<section aria-labelledby="year-2027"><h2 id="year-2027">2027</h2><ul class="entries"><li class="entry" id="yantrikachi-yatra"><article>
+<section aria-labelledby="year-2027"><h2 id="year-2027">2027</h2><ul class="entries"><li class="entry" id="dadasaheb-phalke-watve" data-books-to-buy><article>
+<div class="entry-top"><p class="category">Biography <span aria-hidden="true">·</span> Marathi and English <span class="buy-tag">Books to buy</span></p><time datetime="2027-01-02">Jan 2, 2027</time></div>
+<h3><a href="#dadasaheb-phalke-watve" lang="mr">दादासाहेब फाळके</a></h3>
+<p class="author" lang="mr">बापू वाटवे</p>
+<p class="credit">Bapu Watve · English translation by S. A. Virkar</p>
+<p class="description">A biography of Dhundiraj Govind Phalke, with an account of how he learned filmmaking and made Raja Harishchandra.</p>
+<dl class="edition"><div><dt>Edition</dt><dd>Maharashtra State Board for Literature and Culture · 2002 Marathi first edition<br>National Book Trust · 2024 English third edition · 187 pages</dd></div><div><dt>English ISBN-13</dt><dd>9788123743196</dd></div></dl>
+<ul class="access" aria-label="Reading and edition links"><li><a href="https://sahitya.marathi.gov.in/scans/Dadasaheb%20Phalake.pdf">Read free · Marathi PDF</a></li><li><a href="https://www.nbtindia.gov.in/books_detail__9__national-biography__1215__dadasaheb-phalke-the-father-of-indian-cinema.nbt">Buy the English edition · National Book Trust</a></li><li><a href="https://openlibrary.org/books/OL3443167M/Dadasaheb_Phalke_the_father_of_Indian_cinema">English edition · Open Library record</a></li></ul>
+</article></li>
+<li class="entry" id="dheyastha-shwas-dadasaheb-phalke" data-books-to-buy><article>
+<div class="entry-top"><p class="category">Biography <span aria-hidden="true">·</span> Marathi <span class="buy-tag">Books to buy</span></p><time datetime="2027-01-02">Jan 2, 2027</time></div>
+<h3><a href="#dheyastha-shwas-dadasaheb-phalke" lang="mr">ध्येयस्थ श्वास दादासाहेब फाळके</a></h3>
+<p class="author" lang="mr">ज्योती निसळ</p>
+<p class="credit">Jyoti Nisal</p>
+<p class="description">Nisal recounts Phalke’s life and work with contributions from members of his family.</p>
+<dl class="edition"><div><dt>Edition</dt><dd>Dimple Publication · Marathi print edition · 119 pages</dd></div><div><dt>ISBN-13</dt><dd>9788193280089</dd></div></dl>
+<ul class="access" aria-label="Reading and edition links"><li><a href="https://akshardhara.com/products/9788193280089-dheyastha-shwas-dadasaheb-phalke">Bookseller listing · Akshardhara</a></li><li><a href="https://search.worldcat.org/search?q=bn%3A9788193280089">Find in a library</a></li></ul>
+</article></li>
+<li class="entry" id="dadasaheb-phalke-mujawar" data-books-to-buy><article>
+<div class="entry-top"><p class="category">Biography <span aria-hidden="true">·</span> Marathi <span class="buy-tag">Books to buy</span></p><time datetime="2027-01-02">Jan 2, 2027</time></div>
+<h3><a href="#dadasaheb-phalke-mujawar" lang="mr">दादासाहेब फाळके</a></h3>
+<p class="author" lang="mr">इसाक मुजावर</p>
+<p class="credit">Isak Mujawar</p>
+<p class="description">A Marathi account of Phalke’s life by film historian Isak Mujawar.</p>
+<dl class="edition"><div><dt>Edition</dt><dd>Navachaitanya Prakashan · Marathi print edition · 168 pages</dd></div><div><dt>ISBN</dt><dd>Unverified for this edition</dd></div></dl>
+<ul class="access" aria-label="Reading and edition links"><li><a href="https://www.grantham.in/products/dadasaheb-phalke">Bookseller listing · Grantham</a></li><li><a href="https://akshardhara.com/products/5093-dadasaheb-phalke">Bookseller listing · Akshardhara</a></li></ul>
+</article></li>
+<li class="entry" id="maunankit-dadasaheb-phalke" data-books-to-buy><article>
+<div class="entry-top"><p class="category">Biography <span aria-hidden="true">·</span> Marathi <span class="buy-tag">Books to buy</span></p><time datetime="2027-01-02">Jan 2, 2027</time></div>
+<h3><a href="#maunankit-dadasaheb-phalke" lang="mr">मौनांकित दादासाहेब फाळके यांचे चरित्र</a></h3>
+<p class="author" lang="mr">गंगाधर महांबरे</p>
+<p class="credit">Gangadhar Mahambare</p>
+<p class="description">A Marathi biography listed in the Ajiva Library’s print collection.</p>
+<dl class="edition"><div><dt>Edition</dt><dd>Marathi print edition</dd></div><div><dt>ISBN</dt><dd>Unverified for this edition</dd></div></dl>
+<ul class="access" aria-label="Reading and edition links"><li><a href="https://ajivalibrary.org/wp-content/uploads/2025/03/BIOGRAPHY_compressed_new.pdf#page=44">Ajiva Library catalog · entry 21453</a></li></ul>
+</article></li>
+<li class="entry" id="yantrikachi-yatra"><article>
 <div class="entry-top"><p class="category">Biography <span aria-hidden="true">·</span> Marathi</p><time datetime="2027-01-01">Jan 1, 2027</time></div>
 <h3><a href="#yantrikachi-yatra" lang="mr">यांत्रिकाची यात्रा</a></h3>
 <p class="author" lang="mr">शंकरराव वासुदेव किर्लोस्कर</p>
@@ -338,6 +378,7 @@ footer { border-top: 1px solid var(--rule); padding-block: 1rem 2rem; font-size:
 const filter = document.querySelector('.filter');
 const search = document.querySelector('#search');
 const count = document.querySelector('#count');
+const booksToBuy = document.querySelector('#books-to-buy');
 const sections = Array.from(document.querySelectorAll('main section'), section => ({
   section,
   entries: Array.from(section.querySelectorAll('.entry'), entry => ({
@@ -350,7 +391,7 @@ function showMatches() {
   for (const { section, entries } of sections) {
     let visible = 0;
     for (const { entry, text } of entries) {
-      entry.hidden = !terms.every(term => text.includes(term));
+      entry.hidden = (booksToBuy.checked && !entry.hasAttribute('data-books-to-buy')) || !terms.every(term => text.includes(term));
       visible += Number(!entry.hidden);
     }
     section.hidden = visible === 0;
@@ -359,6 +400,7 @@ function showMatches() {
   count.textContent = total ? `${total} ${total === 1 ? 'book' : 'books'}` : 'No books match your search.';
 }
 search.addEventListener('input', showMatches);
+booksToBuy.addEventListener('change', showMatches);
 showMatches();
 filter.hidden = false;
 const canonicalUrl = document.querySelector('link[rel="canonical"]').href;
